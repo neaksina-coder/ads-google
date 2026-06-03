@@ -1,0 +1,16 @@
+{
+  "name": "ad-pilot",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@9.15.9",
+  "scripts": {
+    "backend:dev": "corepack pnpm --dir backend dev",
+    "backend:build": "corepack pnpm --dir backend build",
+    "backend:start": "corepack pnpm --dir backend start",
+    "backend:test": "corepack pnpm --dir backend test",
+    "frontend:dev": "corepack pnpm --dir frontend dev",
+    "frontend:build": "corepack pnpm --dir frontend build",
+    "frontend:lint": "corepack pnpm --dir frontend lint",
+    "frontend:preview": "corepack pnpm --dir frontend preview"
+  }
+}
